@@ -4,8 +4,6 @@ weight: 1
 description: Software developers, designers, product owners or business analysts. Verify the compatibility of your software with CTC Guarantee Balance API and learn how to test your application in our sandbox environment.
 ---
 
-# CTC Guarantee Balance API testing guide
-
 Learn how to test the compatibility of your software with New Computerised Transit System and [CTC Guarantee Balance API v2.0](/api-documentation/docs/api/service/common-transit-convention-guarantee-balance/2.0).
 
 ## Before you start
